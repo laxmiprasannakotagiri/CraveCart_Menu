@@ -1,0 +1,65 @@
+[
+  {
+    "id": "f1",
+    "name": "Paneer Tikka Wrap",
+    "category": "Wraps",
+    "price": 159,
+    "description": "Smoky paneer, crunchy vegetables and mint sauce.",
+    "image": "/images/paneer-wrap.jpg",
+    "available": true
+  },
+  {
+    "id": "f2",
+    "name": "Classic Veg Burger",
+    "category": "Burgers",
+    "price": 129,
+    "description": "A crispy veggie patty with fresh lettuce and house sauce.",
+    "image": "/images/burger.jpg",
+    "available": true
+  },
+  {
+    "id": "f3",
+    "name": "Margherita Pizza",
+    "category": "Pizza",
+    "price": 249,
+    "description": "Golden crust, mozzarella and rich tomato sauce.",
+    "image": "/images/pizza.jpg",
+    "available": true
+  },
+  {
+    "id": "f4",
+    "name": "Creamy White Pasta",
+    "category": "Pasta",
+    "price": 219,
+    "description": "Creamy herb sauce tossed with penne pasta.",
+    "image": "/images/pasta.jpg",
+    "available": true
+  },
+  {
+    "id": "f5",
+    "name": "Masala Dosa",
+    "category": "South Indian",
+    "price": 99,
+    "description": "Crisp dosa with potato masala and chutneys.",
+    "image": "/images/dosa.jpg",
+    "available": true
+  },
+  {
+    "id": "f6",
+    "name": "Chocolate Brownie",
+    "category": "Desserts",
+    "price": 89,
+    "description": "Warm chocolate brownie with a fudgy centre.",
+    "image": "/images/brownie.jpg",
+    "available": true
+  },
+  {
+    "id": "368c2731-3473-4514-a6f3-f812ad1e8ae8",
+    "name": "chiken roasted mandi with chiken manchurian",
+    "category": "south indian",
+    "price": 259,
+    "description": "spicy and hot delicous food to enjoy the vibe",
+    "image": "\\Pictures\\Screenshots\\Screenshot 2026-12-28 104230.png",
+    "available": true
+  }
+]
